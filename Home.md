@@ -18,5 +18,5 @@ Cloudbursting Stock SWRL is the official shell runtime and console library for a
 - [ ] *Plume DE
 - [ ] *LME for SWRL
 - [ ] *ED-C2 for SWRL
-- [ ] *Superwikia Documentation Library
+- [ ] *Semicom Supervisor Dashboard
  
